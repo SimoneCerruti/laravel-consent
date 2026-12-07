@@ -12,12 +12,24 @@ _Avoid_: Cookie type, purpose group
 The choice a **Consent subject** makes about the **Consent categories**: accept all, reject all, a custom selection, or a withdrawal.
 _Avoid_: Preference, choice
 
+**Managed script**:
+A piece of JavaScript, external or inline, that the site includes but that runs only once the **Consent subject** has granted its **Consent category**.
+_Avoid_: Tracker, tag, third-party script
+
 **Consent version**:
 The number that identifies what a **Consent subject** was asked to decide. It changes when processing changes significantly, and a **Consent decision** made under any other version no longer counts.
 _Avoid_: Policy version, banner version
 
+**Consent log**:
+The append-only record of every **Consent decision**, kept to prove later what was decided, when, and under which **Banner snapshot**.
+_Avoid_: Audit log, consent history
+
+**Banner snapshot**:
+The exact texts and **Consent categories**, in one language and under one **Consent version**, that a **Consent subject** was shown when deciding.
+_Avoid_: Banner version, policy version
+
 **Consent subject**:
-One browser that made a **Consent decision**, known only by a random identifier the package gives it. It is not a person and does not identify one.
+One browser that granted at least one **Consent category**, known only by a random identifier the package gives it. A browser that only refused is never given one. It is not a person and does not identify one.
 _Avoid_: Subject (alone), visitor, user
 
 **Data subject**:
