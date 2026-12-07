@@ -32,6 +32,10 @@ _Avoid_: Banner version, policy version
 One browser that granted at least one **Consent category**, known only by a random identifier the package gives it. A browser that only refused is never given one. It is not a person and does not identify one.
 _Avoid_: Subject (alone), visitor, user
 
+**Opt-out signal**:
+A refusal the browser sends on its own, such as Global Privacy Control, that stands in for the banner while no **Consent decision** exists. It is not itself a **Consent decision** and is never recorded.
+_Avoid_: Do-not-track, GPC decision
+
 **Data subject**:
 The person, in the GDPR sense, whose personal data the site holds and who may ask to export or erase it.
 _Avoid_: Subject (alone), user, customer
