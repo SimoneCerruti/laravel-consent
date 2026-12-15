@@ -20,6 +20,10 @@ _Avoid_: Tracker, tag, third-party script
 A statement of one cookie, or similar storage in the browser, that the site uses: its name, the **Consent category** it belongs to, who receives its data, why, and for how long. Declarations are what the site's cookie policy lists.
 _Avoid_: Cookie definition, storage declaration
 
+**Service**:
+A third party's product that the site loads in the browser or sends personal data to, such as an analytics tool, a payment provider or a mail sender. A Service may set cookies described by **Cookie declarations**, may run **Managed scripts**, and needs a paragraph in the site's legal pages. A Service that works only on the server counts too; what the site does by itself does not.
+_Avoid_: Vendor, tracker, integration, processor
+
 **Consent version**:
 The number that identifies what a **Consent subject** was asked to decide. It changes when processing changes significantly, and a **Consent decision** made under any other version no longer counts.
 _Avoid_: Policy version, banner version
