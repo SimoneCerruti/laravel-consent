@@ -16,6 +16,10 @@ _Avoid_: Preference, choice
 A piece of JavaScript, external or inline, that the site includes but that runs only once the **Consent subject** has granted its **Consent category**.
 _Avoid_: Tracker, tag, third-party script
 
+**Cookie declaration**:
+A statement of one cookie, or similar storage in the browser, that the site uses: its name, the **Consent category** it belongs to, who receives its data, why, and for how long. Declarations are what the site's cookie policy lists.
+_Avoid_: Cookie definition, storage declaration
+
 **Consent version**:
 The number that identifies what a **Consent subject** was asked to decide. It changes when processing changes significantly, and a **Consent decision** made under any other version no longer counts.
 _Avoid_: Policy version, banner version
