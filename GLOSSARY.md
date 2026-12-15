@@ -29,7 +29,7 @@ The exact texts and **Consent categories**, in one language and under one **Cons
 _Avoid_: Banner version, policy version
 
 **Consent subject**:
-One browser that granted at least one **Consent category**, known only by a random identifier the package gives it. A browser that only refused is never given one. It is not a person and does not identify one.
+One browser that granted at least one **Consent category**, known only by a random identifier the package gives it. A browser that only refused is never given one. It is not a person and does not identify one. Shown to the visitor as their consent ID.
 _Avoid_: Subject (alone), visitor, user
 
 **Opt-out signal**:
@@ -39,3 +39,7 @@ _Avoid_: Do-not-track, GPC decision
 **Data subject**:
 The person, in the GDPR sense, whose personal data the site holds and who may ask to export or erase it.
 _Avoid_: Subject (alone), user, customer
+
+**Personal data holder**:
+A part of the site, in this package or another one, that keeps personal data about a **Data subject** and can export or erase it on request. The **Consent log** is one of them.
+_Avoid_: Eraser, data store
